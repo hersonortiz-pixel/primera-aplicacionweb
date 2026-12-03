@@ -1,4 +1,10 @@
-from django.http import HttpResponse
+from django.shortcuts import render
 
 def inicio(request):
-    return HttpResponse("Hola, esta es mi primera aplicación web con Django")
+    return render(request, 'principal/index.html')
+
+def acerca(request):
+    return render(request, 'principal/acerca.html')
+
+def contacto(request):
+    return render(request, 'principal/contacto.html')
